@@ -1,0 +1,9 @@
+# secrets and local files
+*.key
+*.pem
+.env
+*.ovpn
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
